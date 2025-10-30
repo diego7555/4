@@ -1,0 +1,28 @@
+#include <iostream>
+#include <clocale>
+using namespace std;
+
+int main() {
+    setlocale(LC_ALL, "ru");
+    int number;
+    int multiplier = 1;
+    int useranswer;
+
+    cout << "Введите число ";
+    cin >> number;
+
+    while (multiplier <= 10) {
+        int correctanswer = number * multiplier;
+        cout << number << "*" << multiplier << "=";
+        cin >> useranswer;
+        if (useranswer == correctanswer) {
+            cout << " Верно" << endl;
+        }
+        else {
+            cout << " Неверно. Правильный ответ: " << correctanswer << endl;
+        }
+        multiplier++;
+    }
+
+    return 0;
+}
